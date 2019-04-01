@@ -1,4 +1,4 @@
-## System Requirements:
+##
 * Windows 10 x64
 * Quad Core CPU
 * 8 GB Ram
