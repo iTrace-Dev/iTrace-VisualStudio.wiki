@@ -1,4 +1,4 @@
-## The iTrace Visual Studio Plugin Requires:
+The iTrace Visual Studio Plugin Requires:
 * Windows 10 x64
 * Visual Studio 2017
 * Quad Core CPU
