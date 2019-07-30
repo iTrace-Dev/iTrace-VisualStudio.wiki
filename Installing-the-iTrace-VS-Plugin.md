@@ -1,6 +1,7 @@
 ## Software Dependencies
 * Windows 10 x64
 * Microsoft Visual Studio 2017
+* iTrace Core
 
 ## Installing the iTrace VS Plugin
 * Download iTraceVS.vsix from www.i-trace.org
