@@ -3,7 +3,7 @@
 * Microsoft Visual Studio 2017
 
 ## Installing the iTrace VS Plugin
-* Download iTraceVS.vsix from i-trace.org
+* Download iTraceVS.vsix from www.i-trace.org
 * Double click to install as an extension to Visual Studio
 
 ## How to Uninstall
