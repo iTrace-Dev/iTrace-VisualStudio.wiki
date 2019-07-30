@@ -3,7 +3,7 @@
 * Ensure the iTrace VS Plugin has been installed as described here, [[Installing the iTrace VS Plugin]]
 
 ## Basic Usage
-1) Right click Visual Studio and open it as an administrator. This is to ensure the plugin has all the required privileges to connect/listen to sockets, and create/write to files.
+1) Right click Visual Studio and open it as an administrator. This is to ensure the plugin has all the required permissions to connect/listen to sockets, and create/write to files.
 2) Open the project you will run eye tracking on.
 3) You should see an iTrace window pane with controls. If you do not, open it up by going to View > Other Windows > iTrace VS
 4) With the iTrace Core application open, click on Connect to Core. After that, use the iTrace Core application to configure the recording session, and then click Start Tracker.
