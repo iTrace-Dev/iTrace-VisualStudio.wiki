@@ -10,4 +10,6 @@
 ## How to Uninstall
 1) Go to the Visual Studio `Tools` menu and click `Extensions and Updates`
 1) Find iTraceVS and it will have the option to `disable` or `uninstall` the extension
-    * If you choose `uninstall`, the process will begin once you close all instances of Visual Studio
+1) Click `uninstall` (the uninstall process will begin once you close all instances of Visual Studio 2017)
+1) When the iTraceVS VSIX Installer window appears, click `Modify`
+1) Click `Close` when the uninstall is complete
