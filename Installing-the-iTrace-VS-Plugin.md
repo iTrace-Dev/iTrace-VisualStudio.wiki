@@ -4,10 +4,10 @@
 * iTrace Core
 
 ## Installing the iTrace VS Plugin
-* Download iTraceVS.vsix from www.i-trace.org
-* Double click to install as an extension to Visual Studio
+1) Download iTraceVS.vsix from www.i-trace.org
+1) Double click iTraceVS.vsix to install the iTraceVS extension to Visual Studio 2017
 
 ## How to Uninstall
-* Go to Tools > Extensions and Updates
-* Find iTraceVS and it will have the option to disable or uninstall the extension
-  * If you choose to uninstall the process will begin once you close all instances of Visual Studio
+1) Go to the Visual Studio `Tools` menu and click `Extensions and Updates`
+1) Find iTraceVS and it will have the option to `disable` or `uninstall` the extension
+    * If you choose `uninstall`, the process will begin once you close all instances of Visual Studio
