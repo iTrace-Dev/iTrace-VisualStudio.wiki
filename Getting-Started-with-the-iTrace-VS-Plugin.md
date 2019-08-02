@@ -20,7 +20,7 @@ This is to ensure the plugin has all the required permissions to connect and lis
 You should see an iTrace window pane with controls if you have used it before. If it is your first time using the tool or it has not been saved as part of your Visual Studio window layout you can bring up the window by going to View > Other Windows > iTrace VS
 
 ## Changing the Socket Port
-The socket port number setting can be found by going to Tools > Options and from that menu clicking on iTrace > iTrace Settings, then you can change the socket port number to your desired value and click OK. 
+The socket port number setting can be found by going to Tools > Options and from that menu clicking on iTrace > iTrace Settings, then you can change the socket port number to your desired value and click OK. Valid socket port values are between 1025 and 65535.
 
 This change goes into effect when you click the 'Connect to Core' button so do this before beginning a session. Ensure all socket port changes are also done to the iTrace Core Application. Mismatched socket ports will result in you being unable to connect the two tools.
 
