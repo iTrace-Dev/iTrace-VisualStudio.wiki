@@ -27,8 +27,10 @@ This change goes into effect when you click the 'Connect to Core' button so do t
 ## Connecting to iTrace Core
 The iTraceVS window contains a button labeled 'Connect to Core'. Clicking it will prompt the plugin to attempt to connect to the socket port specified in your iTrace Settings. Once successfully connected the button text will change to say 'Disconnect'.
 
+Attempting to 'Connect to Core' will fail if the iTrace Core application is not running, the iTrace Core application is running but using a different socket port than specified for the iTraceVS plugin, or if Visual Studio is not being run as administrator.
+
 ## Recording Data
-Start and stop data collection using the iTrace Core application. You can record multiple sessions at once by choosing to Start Tracking again after you Stop Tracking as long as you have not disconnected the plugin yet. Starting a new session causes the plugin to finish and close its output file from the previous session and create a new one for the new session.
+Start and stop data collection using the iTrace Core application. You can record multiple sessions in succession by choosing to Start Tracking again after you Stop Tracking as long as you have not disconnected the plugin yet. Starting a new session this way completes the previous session and beings the new one.
 
 ## Disconnect from iTrace Core 
-If you are completely finished with data collection from your subject, stop the tracker using the iTrace Core application and then click 'Disconnect' on the plugin. This closes the environment tags of the last plugin output file. Closing Visual Studio without disconnecting will leave you with invalid XML since some tags will be left open.
+If you are completely finished with data collection from your subject, stop the tracker using the iTrace Core application and then click 'Disconnect' on the plugin. Closing Visual Studio without disconnecting will leave you with invalid XML document.
