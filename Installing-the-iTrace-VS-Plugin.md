@@ -3,7 +3,10 @@
 * Microsoft Visual Studio 2017
 * iTrace Core
 
-## Installing the iTrace VS Plugin
+## System Requirements
+System requirements for using iTraceVS Plugin are the same as the requirements for the eye tracker you intend to use. Please refer to your tracker vendor's documentation for exact specifications.
+
+## Installing the iTraceVS Plugin
 1) Download iTraceVS.vsix from www.i-trace.org
 1) Double click iTraceVS.vsix to install the iTraceVS extension to Visual Studio 2017
 
