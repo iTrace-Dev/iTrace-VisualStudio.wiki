@@ -14,7 +14,7 @@ To get eye tracking data, this plugin uses the iTrace-Core. You must have this p
 Ensure the iTrace VS Plugin has been installed as described here, [[Installing the iTrace VS Plugin]]
 
 ## Opening Visual Studio as Administrator
-This is to ensure the plugin has all the required permissions to connect and listen to sockets, and to create/write to files. Opening Visual Studio as an administrator can be done by right clicking the desktop shortcut for Visual Studio and selecting Run as Administrator. If you use a start menu shortcut you can right click and find Run as Administrator under the More section.
+This is to ensure the plugin has all the required permissions to connect and listen to sockets, and to create/write to files. Opening Visual Studio as an administrator can be done by right clicking the desktop shortcut for Visual Studio and selecting `Run as administrator`. If you are launching Visual Studio 2017 from the start menu you will need to right click the Visual Studio 2017 icon, use your mouse to highlight `more`, and then click `Run as administrator`.
 
 ## Viewing the iTraceVS Window
 You should see an iTrace window pane with controls if you have used it before. If it is your first time using the tool or it has not been saved as part of your Visual Studio window layout you can bring up the window by going to View > Other Windows > iTrace VS
