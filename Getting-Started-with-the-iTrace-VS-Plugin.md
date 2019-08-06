@@ -11,23 +11,23 @@
 ## Before You Begin
 To get eye tracking data, this plugin uses the iTrace Core. You must have this program installed before you can use the extension. It is available at: https://github.com/iTrace-Dev/iTrace-Core
 
-Ensure the iTraceVS Plugin has been installed as described here, [[Installing the iTraceVS Plugin]]
+Ensure the iTrace VS Plugin has been installed as described here, [[Installing the iTrace VS Plugin]]
 
 ## Opening Visual Studio as Administrator
 This is to ensure the plugin has all the required permissions to connect and listen to sockets, and to create/write to files. Opening Visual Studio as an administrator can be done by right clicking the desktop shortcut for Visual Studio and selecting `Run as administrator`. If you are launching Visual Studio 2017 from the start menu you will need to right click the Visual Studio 2017 icon, use your mouse to highlight `more`, and then click `Run as administrator`.
 
-## Viewing the iTraceVS Plugin Window
-You should see an iTraceVS Plugin window pane with controls if you have used it before. If it is your first time using the tool or it has not been saved as part of your Visual Studio window layout you can bring up the window by going to `View-> Other Windows-> iTraceVS Plugin`
+## Viewing the iTrace VS Plugin Window
+You should see an iTrace VS Plugin window pane with controls if you have used it before. If it is your first time using the tool or it has not been saved as part of your Visual Studio window layout you can bring up the window by going to `View-> Other Windows-> iTrace VS Plugin`
 
 ## Changing the Socket Port
-The socket port number setting can be found by going to `Tools-> Options` and from that menu clicking on iTraceVS Plugin-> iTraceVS Plugin Settings`, then you can change the socket port number to your desired value and click OK. Valid socket port values are between 1025 and 65535.
+The socket port number setting can be found by going to `Tools-> Options` and from that menu clicking on iTrace VS Plugin-> iTrace VS Plugin Settings`, then you can change the socket port number to your desired value and click OK. Valid socket port values are between 1025 and 65535.
 
 This change goes into effect when you click the 'Connect to Core' button so do this before beginning a session. Ensure all socket port changes are also done to the iTrace Core Application. Mismatched socket ports will result in you being unable to connect the two tools.
 
 ## Connecting to iTrace Core
-The iTraceVS Plugin window contains a button labeled 'Connect to Core'. Clicking it will prompt the plugin to attempt to connect to the socket port specified in your iTraceVS Plugin Settings. Once successfully connected the button text will change to say 'Disconnect'.
+The iTrace VS Plugin window contains a button labeled 'Connect to Core'. Clicking it will prompt the plugin to attempt to connect to the socket port specified in your iTrace VS Plugin Settings. Once successfully connected the button text will change to say 'Disconnect'.
 
-Attempting to 'Connect to Core' will fail if the iTrace Core application is not running, the iTrace Core application is running but using a different socket port than specified for the iTraceVS Plugin, or if Visual Studio is not being run as administrator.
+Attempting to 'Connect to Core' will fail if the iTrace Core application is not running, the iTrace Core application is running but using a different socket port than specified for the iTrace VS Plugin, or if Visual Studio is not being run as administrator.
 
 ## Recording Data
 Start and stop data collection using the iTrace Core application. You can record multiple sessions in succession by choosing to Start Tracking again after you Stop Tracking as long as you have not disconnected the plugin yet. Starting a new session this way completes the previous session and beings the new one.
