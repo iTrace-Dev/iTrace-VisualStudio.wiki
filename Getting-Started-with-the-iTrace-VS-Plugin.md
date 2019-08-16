@@ -9,7 +9,7 @@
     * **Always disconnect before closing Visual Studio to ensure all XML tags in the output data are properly closed**
 
 ## Before You Begin
-To get eye tracking data, this plugin uses the iTrace Core. You must have this program installed before you can use the extension. It is available at: https://github.com/iTrace-Dev/iTrace-Core
+To get eye tracking data, this plugin requires iTrace Core v0.1.0 to be [downloaded](http://www.sdml.cs.kent.edu/itrace/alpha-0_1_0/iTrace-Core-Installer.exe) and installed before you use the extension.
 
 Ensure the iTrace VS Plugin has been installed as described here, [[Installing the iTrace VS Plugin]]
 
