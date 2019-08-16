@@ -1,7 +1,7 @@
 ## Software Dependencies
 * Windows 10 x64
 * Microsoft Visual Studio 2017 (x86)
-* iTrace Core
+* iTrace Core v0.1.0
 
 ## System Requirements
 System requirements for using iTrace VS Plugin are the same as the requirements for the eye tracker you intend to use. Please refer to your tracker vendor's documentation for exact specifications.
